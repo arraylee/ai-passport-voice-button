@@ -1,0 +1,14 @@
+.DS_Store
+.venv/
+build/
+build-en/
+*.log
+sdkconfig
+sdkconfig.old
+release/
+evidence/test_*
+evidence/render_preview*
+evidence/*.ppm
+evidence/device-backup/
+__pycache__/
+*.pyc
