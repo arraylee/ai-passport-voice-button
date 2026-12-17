@@ -1,8 +1,8 @@
-# 小花语音键 · Flower Voice Key (`v0.3.2`)
+# 语音键盘鼠标：电脑语音输入、发消息、切窗口 · Bluetooth Voice Key (`v0.3.2`)
 
-> 适用于 **FoloToy AI PASSPORT**（Standard 与 Motion 通用）的开源蓝牙语音按键、一键发消息与切应用固件，支持 **Mac & Windows**，提供 **中文默认版 (`v0.3.2`)** 与 **英文默认版 (`v0.3.2-en`)** 双语言构建。
+> 把 **FoloToy AI PASSPORT**（Standard 与 Motion 通用）变成电脑的蓝牙语音键盘鼠标：支持 **Mac & Windows**，按住语音输入、一键发送消息、长按切换电脑应用窗口，提供 **中文默认版 (`v0.3.2`)** 与 **英文默认版 (`v0.3.2-en`)** 双语言构建。
 >
-> Open-source Bluetooth voice typing, one-tap send, and app switcher firmware for **FoloToy AI PASSPORT** (compatible with both Standard and Motion editions), built for **Mac & Windows** in both **Chinese (`v0.3.2`)** and **English (`v0.3.2-en`)** builds.
+> Turn **FoloToy AI PASSPORT** (Standard & Motion) into a Bluetooth voice key & app switcher for **Mac & Windows** — dictate hands-free, send messages in one tap, and switch computer windows without installing any desktop software. Available in **Chinese (`v0.3.2`)** and **English (`v0.3.2-en`)** builds.
 
 <p align="center">
   <img src="assets/cover-cn-3x4.png" alt="小花语音键封面" width="260" />
